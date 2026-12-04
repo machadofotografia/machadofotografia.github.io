@@ -2,7 +2,6 @@
 title: DANIELE  ALTA JOALHERIA
 categoria: _categorias/ensaios.md
 capa: /media/daniele-11.jpg
-data: 2026-12-04
 fotos:
   - /media/img-2122.jpg
   - /media/daniele-4.jpg
