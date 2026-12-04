@@ -1,5 +1,5 @@
 ---
-title: DANIELE  ALTA JOALHERIA
+title: DANIELE ALTA JOALHERIA
 categoria: _categorias/ensaios.md
 capa: /media/daniele-11.jpg
 fotos:
